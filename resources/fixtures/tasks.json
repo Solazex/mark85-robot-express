@@ -1,0 +1,67 @@
+{
+    "create": {
+        "user": {
+            "name": "Solazex Dras",
+            "email": "solazex@hotmail.com",
+            "password": "12345678"
+
+        },
+        "task": {
+            "name": "Logar no Tíbia para caçar",
+            "tags": ["Knight", "Axe", "Hunt"]
+
+        }
+    },
+    "duplicate": {
+        "user": {
+            "name": "bruce dickinson",
+            "email": "bruce@hotmail.com",
+            "password": "12345678"
+
+        },
+        "task": {
+            "name": "Gravar novo album solo",
+            "tags": []
+
+        }
+    },
+    "tags_limit": {
+        "user": {
+            "name": "Michael Kiske",
+            "email": "kiske@hotmail.com",
+            "password": "12345678"
+
+        },
+        "task": {
+            "name": "Criar musicas Helloween",
+            "tags": ["musica", "cantar", "banda", "powermetal"]
+
+        }
+    },
+    "done": {
+        "user": {
+            "name": "Gary Moore",
+            "email": "gary@hotmail.com",
+            "password": "12345678"
+
+        },
+        "task": {
+            "name": "compôr uma nova música",
+            "tags": ["musica", "cantar", "guitarra"]
+
+        }
+    },
+    "delete": {
+        "user": {
+            "name": "Tony Kakko",
+            "email": "Kakko@hotmail.com",
+            "password": "12345678"
+
+        },
+        "task": {
+            "name": "Voltar as origens do Sonata Arctica",
+            "tags": ["musica", "cantar", "powermetal"]
+
+        }
+    }
+}
